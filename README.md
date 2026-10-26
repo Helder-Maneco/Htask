@@ -18,7 +18,8 @@ O projeto utiliza o seguinte ecossistema:
 
 * **Language:** [TypeScript](https://www.typescriptlang.org/)
 * **Runtime:** [Node.js](https://nodejs.org/) (ES Modules)
-* **Testing:** [Jest](https://jestjs.io/)
+* **Testing:** [Vitest](https://vitest.dev/)
+* **Lib para UI:** [InkUI](https://inkui-lib.vercel.app/)
 
 ---
 
