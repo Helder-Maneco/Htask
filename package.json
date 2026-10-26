@@ -1,0 +1,26 @@
+{
+  "name": "htask",
+  "version": "1.0.0",
+  "description": "Htask - The Manager task for my live, and we live",
+  "keywords": [
+    "task-manager",
+    "productivity",
+    "htask",
+    "CLI"
+  ],
+  "homepage": "https://github.com/Helder-Maneco/Htask#readme",
+  "bugs": {
+    "url": "https://github.com/Helder-Maneco/Htask/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Helder-Maneco/Htask.git"
+  },
+  "license": "MIT",
+  "author": "Helder (FlixCodes)",
+  "type": "module",
+  "main": "core.ts",
+  "scripts": {
+    "test": "jest"
+  }
+}
