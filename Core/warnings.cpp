@@ -15,5 +15,6 @@ void Expiration (void)
 }
 int main(void)
 {
-  std::cout << "horas: ",Expiration();
+  std::cout << "hours: ",Expiration();
+  std::cout << "Data: ", Expiration();
 }
