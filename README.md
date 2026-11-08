@@ -2,36 +2,36 @@
 
 > **Htask** - The task manager for my life, and we live.
 
-Um gerenciador de tarefas em linha de comando (CLI) desenvolvido em TypeScript para organizar rotinas, tarefas e projetos de forma simples e direta no terminal.
+A command-line (CLI) task manager developed in TypeScript to organize routines, tasks, and projects directly from your terminal in a simple and straightforward way.
 
 ---
 
-⚠️ **AVISO IMPORTANTE**
-> **Projeto em Desenvolvimento (Weekend Project)** 🛠️  
-> Este repositório é um **projeto de fim de semana** feito para fins de aprendizado, experimentação e uso pessoal. Ele se encontra em **fase ativa de desenvolvimento**, o que significa que funcionalidades podem mudar, bugs podem acontecer e novos recursos serão adicionados aos poucos conforme o tempo livre permitir!
+⚠️ **IMPORTANT NOTICE**
+> **Project Under Development (Weekend Project)** 🛠️  
+> This repository is a **weekend project** built for learning, experimentation, and personal use. It is currently in **active development**, which means features may change, bugs might occur, and new functionality will be added gradually as free time permits!
 
 ---
 
-## 🚀 Tecnologias
+## 🚀 Tech Stack
 
-O projeto utiliza o seguinte ecossistema:
+The project utilizes the following ecosystem:
 
-* **Language:** [TypeScript](https://www.typescriptlang.org/)
-* **Runtime:** [Node.js](https://nodejs.org/) (ES Modules)
-* **Testing:** [Vitest](https://vitest.dev/)
-* **Lib para UI:** [InkUI](https://inkui-lib.vercel.app/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Runtime:** [Node.js](https://nodejs.org/) (ES Modules)
+- **Testing:** [Vitest](https://vitest.dev/)
+- **UI Library:** [InkUI](https://inkui-lib.vercel.app/)
 
 ---
 
-## 💻 Como Executar o Projeto
+## 💻 How to Run the Project
 
-### Pré-requisitos
-* **Node.js** (versão 18+ recomendada)
-* **npm** instalado
+### Prerequisites
+- **Node.js** (v18+ recommended)
+- **npm** installed
 
-### Passo a passo
+### Step-by-step
 
-1. **Clone o repositório:**
+1. **Clone the repository:**
    ```bash
    git clone [https://github.com/Helder-Maneco/Htask.git](https://github.com/Helder-Maneco/Htask.git)
    cd Htask
